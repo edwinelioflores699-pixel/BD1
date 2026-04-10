@@ -1,0 +1,16 @@
+para el dino ELIO :
+ya clone los repositorios : ED1,ED2,BD1,ED1 y ED2 del ing. Peinado
+
+ya están vinculado con tu cuenta GitHub.
+ahora cuando quiera subir tus código a tu GitHub necesitas estos comando:
+"pero antes debes de ir a la carpeta donde están tus código das click derecho buscas la opción OPEN GIT BASH HERE,se te abrirá una ventana de comando"
+---comandos:---
+git status : muestra los archivos nuevos y modificados de tu carpeta
+
+git add . :agregas todos los archivos que muestran si queres uno en especifico poner en vez de (.) pones ejemplo "prueba.txt" con comillas
+
+git commit -m "comentario": con esto pones un comentario a lo que envias .
+
+git push : envia los archivos seleccionados
+
+git pull : esto se utiliza para actualizar tus carpetas local de las modificaciones de tus repositorios  
